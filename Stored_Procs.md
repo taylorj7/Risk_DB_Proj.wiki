@@ -1,14 +1,16 @@
-create user
+create user (Implemented)
 
-login
+login (Implemented)
 
-change password
+change password (Implemented)
 
-get active games
+get active games (implemented)
 
 join game
 
 get active player
+
+create game (implemented)
 
 get turn #
 
