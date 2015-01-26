@@ -6,7 +6,7 @@ change password (Implemented)
 
 get active games (implemented)
 
-join game
+add player to game (TODO) - Username , Username , ID
 
 get active player
 
@@ -16,6 +16,6 @@ get turn #
 
 get hand
 
-get game state
+get game state (TODO) - Username, ID
 
 get new troop count
